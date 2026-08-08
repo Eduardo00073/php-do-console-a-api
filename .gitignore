@@ -1,0 +1,17 @@
+# Arquivos temporários e logs
+*.log
+*.tmp
+uploads/*
+!uploads/.gitkeep
+diario_tcc.txt
+total_visitas.txt
+alunos.csv
+config_robo.json
+banco_api.json
+backup_modulo10.zip
+
+# IDE e Sistema Operacional
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
