@@ -10,7 +10,7 @@
 
 $texto = "O PHP é uma linguagem versátil. É usada em servidores web. 
 Também roda no console. Professor Eduardo utiliza PHP nas aulas de robótica 
-do Colégio XV de Abril.";
+do Escola de Tecnologia.";
 
 $palavras   = str_word_count($texto);
 $caracteres = mb_strlen($texto);

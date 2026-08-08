@@ -8,7 +8,7 @@
  * @concepts    closure, use, escopo capturado
  */
 
-$escola = "Colégio XV de Abril";
+$escola = "Escola de Tecnologia";
 $professor = "Eduardo";
 
 // A closure "captura" variáveis externas com use()

@@ -11,7 +11,7 @@
 
 $nome  = "Eduardo";
 $cargo = "Professor de Robótica";
-$escola = "Colégio XV de Abril";
+$escola = "Escola de Tecnologia";
 
 // Concatenação com ponto (.)
 echo "Nome: " . $nome . " | Cargo: " . $cargo . "\n";

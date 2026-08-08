@@ -25,11 +25,11 @@ function validarEmail($email) {
 echo "=== Validador de E-mail ===\n";
 
 $testes = [
-    "prof.eduardo@colegioxv.edu.br",
+    "prof.eduardo@escola.edu.br",
     "gabriel@empresa.com",
     "invalido@",
     "aluno@escola",
-    "heloisa.silva@fatec.sp.gov.br",
+    "heloisa.silva@escola.edu.br",
     "@semNome.com"
 ];
 

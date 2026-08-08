@@ -8,7 +8,7 @@
  * @concepts    for crescente, concatenação em loop
  */
 
-echo "=== Gerador de Avaliações — Colégio XV de Abril ===\n";
+echo "=== Gerador de Avaliações — Escola de Tecnologia ===\n";
 
 for ($ano = 1; $ano <= 9; $ano++) {
     $periodo = ($ano <= 5) ? "Fund. I" : "Fund. II";

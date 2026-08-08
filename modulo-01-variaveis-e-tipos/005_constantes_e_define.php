@@ -14,7 +14,7 @@ define("VERSAO_SISTEMA", "2.0");
 define("ANO_INICIO", 2013);
 
 // const — funciona apenas no escopo global (não dentro de if/funções)
-const ESCOLA = "Colégio XV de Abril";
+const ESCOLA = "Escola de Tecnologia";
 const MAX_ALUNOS_TURMA = 35;
 
 echo "Sistema AVA v" . VERSAO_SISTEMA . "\n";

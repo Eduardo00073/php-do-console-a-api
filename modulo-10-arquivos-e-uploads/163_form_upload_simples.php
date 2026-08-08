@@ -12,7 +12,7 @@
 <html lang="pt-br">
 <head><meta charset="UTF-8"><title>Envio de Atividades</title></head>
 <body style="font-family: sans-serif; padding: 20px;">
-    <h2>Envio de Tarefas — Colégio XV de Abril</h2>
+    <h2>Envio de Tarefas — Escola de Tecnologia</h2>
     <form action="164_processando_upload.php" method="POST" enctype="multipart/form-data">
         <label>Selecione seu arquivo Scratch (.sb3) ou PDF:</label><br><br>
         <input type="file" name="arquivo_aluno" required><br><br>

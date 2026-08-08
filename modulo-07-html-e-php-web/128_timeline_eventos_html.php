@@ -11,7 +11,7 @@
 $eventos = [
     ["data" => "2013", "titulo" => "Início na Carreira de Dev", "desc" => "Primeiros projetos comerciais."],
     ["data" => "2021", "titulo" => "Início na Docência", "desc" => "Aulas de Robótica e Programação."],
-    ["data" => "2024", "titulo" => "Projetos Fatec & OBI", "desc" => "Treinamento de alunos para olimpíadas."],
+    ["data" => "2024", "titulo" => "Projetos de Robótica & OBI", "desc" => "Treinamento de alunos para olimpíadas."],
     ["data" => "2026", "titulo" => "Mestre & Repositório 200 Exercícios", "desc" => "Consolidação de materiais."],
 ];
 ?>

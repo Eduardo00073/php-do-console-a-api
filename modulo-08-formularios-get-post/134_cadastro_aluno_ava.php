@@ -28,7 +28,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <html lang="pt-br">
 <head><meta charset="UTF-8"><title>Cadastro AVA</title></head>
 <body style="font-family: sans-serif; padding: 20px;">
-    <h2>Cadastro de Aluno — Colégio XV de Abril</h2>
+    <h2>Cadastro de Aluno — Escola de Tecnologia</h2>
 
     <?php if ($sucesso): ?>
         <p style="color: green;">✓ Aluno <?= htmlspecialchars($nome) ?> cadastrado com sucesso!</p>

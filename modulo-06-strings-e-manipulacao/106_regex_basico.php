@@ -16,7 +16,7 @@ preg_match_all('/\d+/', $texto, $numeros);
 echo "Números encontrados: " . implode(", ", $numeros[0]) . "\n";
 
 // Verificar formato de e-mail (simplificado)
-$emails = ["eduardo@fatec.edu.br", "invalido@", "aluno@escola.com", "@nada.com"];
+$emails = ["eduardo@escola.edu.br", "invalido@", "aluno@escola.com", "@nada.com"];
 foreach ($emails as $email) {
     $valido = preg_match('/^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/', $email);
     echo "{$email}: " . ($valido ? "✓ Válido" : "✗ Inválido") . "\n";

@@ -10,11 +10,11 @@
 
 // Credenciais válidas (simulando dados de um "banco")
 $loginCorreto = "prof.eduardo";
-$senhaCorreta = "Fatec2026!";
+$senhaCorreta = "SenhaSegura2026!";
 
 // Dados "digitados" (em produção viriam de um formulário)
 $loginDigitado = "prof.eduardo";
-$senhaDigitada = "Fatec2026!";
+$senhaDigitada = "SenhaSegura2026!";
 
 echo "=== Login — Painel Administrativo ===\n";
 

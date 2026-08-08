@@ -8,7 +8,7 @@
  * @concepts    strlen, preg_match, operadores lógicos &&
  */
 
-$senha = "FatecJales2026!";
+$senha = "SenhaSegura2026!";
 
 $temMinimo     = strlen($senha) >= 8;
 $temMaiuscula  = preg_match('/[A-Z]/', $senha);

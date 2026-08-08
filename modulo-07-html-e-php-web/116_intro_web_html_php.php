@@ -8,7 +8,7 @@
  * @concepts    HTML5, tag PHP <?php ?>, renderização no servidor
  */
 
-$titulo = "Painel Acadêmico — Fatec Jales";
+$titulo = "Painel Acadêmico — Lógica & Web";
 $curso = "Análise e Desenvolvimento de Sistemas";
 $dataAtual = date("d/m/Y H:i:s");
 ?>

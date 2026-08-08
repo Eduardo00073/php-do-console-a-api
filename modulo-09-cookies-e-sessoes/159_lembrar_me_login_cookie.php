@@ -23,7 +23,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <html lang="pt-br">
 <head><meta charset="UTF-8"><title>Lembrar-me Cookie</title></head>
 <body style="font-family: sans-serif; padding: 20px;">
-    <h2>Login AVA — Colégio XV de Abril</h2>
+    <h2>Login AVA — Escola de Tecnologia</h2>
     <form method="POST">
         <p><label>Usuário:</label><br>
         <input type="text" name="usuario" value="<?= htmlspecialchars($usuarioSalvo) ?>" required></p>

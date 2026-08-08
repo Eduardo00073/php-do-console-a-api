@@ -10,7 +10,7 @@
 
 $moduloSelecionado = 3;
 
-echo "=== Menu do AVA — Colégio XV de Abril ===\n";
+echo "=== Menu do AVA — Escola de Tecnologia ===\n";
 echo "Módulo selecionado: {$moduloSelecionado}\n";
 echo "Carregando: ";
 

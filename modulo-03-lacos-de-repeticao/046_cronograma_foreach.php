@@ -11,10 +11,10 @@
 $cronograma = [
     "Segunda"  => "Planejamento de Aulas",
     "Terça"    => "Robótica no Colégio + Scratch",
-    "Quarta"   => "Robótica + Fatec à noite",
+    "Quarta"   => "Robótica + Estudos de Programação",
     "Quinta"   => "Arduino + Manutenção dos kits",
     "Sexta"    => "Revisão + Preparação semanal",
-    "Sábado"   => "Estudos Fatec / Projetos pessoais",
+    "Sábado"   => "Estudos de TI / Projetos pessoais",
     "Domingo"  => "Descanso / Pesca",
 ];
 

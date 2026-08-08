@@ -27,7 +27,7 @@ $kpis = [
     </style>
 </head>
 <body style="background: #f8f9fa; padding: 30px;">
-    <h2>Resumo das Turmas — Colégio XV de Abril</h2>
+    <h2>Resumo das Turmas — Escola de Tecnologia</h2>
     <div class="kpi-container">
         <?php foreach ($kpis as $k): ?>
             <div class="kpi-card">

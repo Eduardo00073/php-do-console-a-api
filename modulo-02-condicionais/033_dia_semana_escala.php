@@ -19,7 +19,7 @@ if ($diaNumero >= 1 && $diaNumero <= 5) {
 
     switch ($diaNumero) {
         case 1: echo "Atividade: Planejamento das aulas de robótica\n"; break;
-        case 2: echo "Atividade: Aulas no Colégio XV de Abril\n"; break;
+        case 2: echo "Atividade: Aulas no Escola de Tecnologia\n"; break;
         case 3: echo "Atividade: Aulas + Estudos Fatec à noite\n"; break;
         case 4: echo "Atividade: Aulas + Manutenção dos kits\n"; break;
         case 5: echo "Atividade: Aulas + Revisão semanal\n"; break;

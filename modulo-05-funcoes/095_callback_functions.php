@@ -19,7 +19,7 @@ function processarLista(array $itens, callable $funcao): array {
 // Diferentes funções de processamento
 $maiuscula = fn($s) => strtoupper($s);
 $contarLetras = fn($s) => strlen($s);
-$formatarEmail = fn($s) => strtolower($s) . "@colegioxv.edu.br";
+$formatarEmail = fn($s) => strtolower($s) . "@escola.edu.br";
 
 $nomes = ["Ana", "Pedro", "Lucas"];
 

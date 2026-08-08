@@ -30,7 +30,7 @@ class Professor extends Usuario {
     }
 }
 
-$prof = new Professor("Eduardo Junior", "eduardo@colegioxv.edu.br");
+$prof = new Professor("Eduardo Junior", "eduardo@escola.edu.br");
 echo "=== Herança de Usuários ===\n";
 echo $prof->getDados() . "\n";
 $prof->darAula();

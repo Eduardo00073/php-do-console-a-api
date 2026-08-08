@@ -22,7 +22,7 @@ echo "\nNotas convertidas (0-10): " . implode(", ", $notas10) . "\n";
 
 // Gerar e-mails automáticos
 $alunos = ["lucas", "beatriz", "joao"];
-$emails = array_map(fn($a) => "{$a}@colegioxv.edu.br", $alunos);
+$emails = array_map(fn($a) => "{$a}@escola.edu.br", $alunos);
 echo "\nE-mails gerados:\n";
 foreach ($emails as $email) {
     echo "  → {$email}\n";

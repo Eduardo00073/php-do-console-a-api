@@ -14,7 +14,7 @@ $notaMinima  = 6.0;
 $frequencia  = 78; // percentual
 $freqMinima  = 75;
 
-echo "=== Resultado Final — AVA Colégio XV de Abril ===\n";
+echo "=== Resultado Final — AVA Escola de Tecnologia ===\n";
 echo "Aluno: {$nomeAluno}\n";
 echo "Nota: {$notaFinal} | Frequência: {$frequencia}%\n";
 

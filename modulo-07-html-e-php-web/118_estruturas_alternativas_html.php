@@ -18,7 +18,7 @@ $moduloAtivo = true;
     <title>Lista de Chamada AVA</title>
 </head>
 <body>
-    <h2>Turma de Robótica — Colégio XV de Abril</h2>
+    <h2>Turma de Robótica — Escola de Tecnologia</h2>
     
     <?php if ($moduloAtivo): ?>
         <p style="color: green;">✓ Módulo ativo para lançamentos de frequência.</p>

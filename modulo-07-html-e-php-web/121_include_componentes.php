@@ -9,7 +9,7 @@
  */
 
 // Simulação de cabeçalhoinline para manter o exercício autoconferível
-$headerHTML = "<header style='background:#333; color:#fff; padding:15px;'><h1>Portal AVA — XV de Abril</h1></header>";
+$headerHTML = "<header style='background:#333; color:#fff; padding:15px;'><h1>Portal AVA — Escola de Tecnologia</h1></header>";
 $footerHTML = "<footer style='background:#222; color:#aaa; padding:10px; text-align:center;'><p>&copy; 2026 Prof. Eduardo Junior</p></footer>";
 
 ?>

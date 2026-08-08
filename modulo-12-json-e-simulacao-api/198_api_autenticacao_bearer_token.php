@@ -13,7 +13,7 @@ header('Content-Type: application/json');
 $headers = getallheaders();
 $authHeader = $headers['Authorization'] ?? '';
 
-if ($authHeader === 'Bearer fatec2026secret') {
+if ($authHeader === 'Bearer secrettoken2026') {
     echo json_encode(["status" => "autorizado", "dados" => "Acesso concedido à API administrativa"]);
 } else {
     http_response_code(401);

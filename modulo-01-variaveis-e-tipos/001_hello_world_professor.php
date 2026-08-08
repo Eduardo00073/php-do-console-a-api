@@ -13,7 +13,7 @@
 echo "=== Bem-vindo ao PHP via Console! ===\n";
 echo "Prof. Eduardo Junior Alcântara da Silva\n";
 echo "Desenvolvedor desde 2013 | Docente há 3 anos\n";
-echo "Fatec Jales — Análise e Desenvolvimento de Sistemas\n";
+echo "Análise e Desenvolvimento de Sistemas — Lógica & Web\n";
 
 // Também é possível usar aspas simples — mas aí o \n não funciona:
 echo 'Essa linha NÃO vai pular com \n dentro de aspas simples.' . "\n";
