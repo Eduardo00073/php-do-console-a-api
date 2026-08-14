@@ -508,3 +508,15 @@ Este repositório é distribuído sob a licença **MIT**. Você é livre para ut
 <div align="center">
   <sub>Desenvolvido com ☕ café na cafeteira Genio S Plus e 🚀 paixão pelo ensino de tecnologia.</sub>
 </div>
+
+---
+
+## ⭐ Gostou do projeto?
+
+Se este material te ajudou, deixe uma estrela — isso ajuda outros desenvolvedores a encontrarem o repositório.
+
+### 🔗 Outros projetos relacionados
+
+📚 [Books API](https://github.com/Eduardo00073/books-api) — API REST em Spring Boot com JWT para gestão de livros.
+
+🛢️ [SQL — Banco de Dados](https://github.com/Eduardo00073/sql-banco-de-dados) — scripts SQL do básico ao avançado.
